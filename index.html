@@ -19412,7 +19412,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
             <th scope="col">Signal</th>
             <th scope="col">V/div</th>
             <th scope="col">ms/div</th>
-            <th scope="col">V<sub>pp</sub><br>V</th>
+            <th scope="col">V<sub>p</sub><br>V</th>
             <th scope="col">T<br>ms</th>
             <th scope="col">f<br>Hz</th>
            </tr>
@@ -20257,7 +20257,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
        <ul>
         <li>Set +12 V and −12 V relative to the supply common 0 V terminal. Verify both with the DMM before connecting the IC. Follow the supply instructions for dual operation. The input signals are AC; the IC power remains DC.</li>
         <li>Place the IC across the breadboard centre gap.</li>
-        <li>Use a 1 kHz sine wave with zero DC offset. Set the generator load display to Hi Z if available. Use measured peak to peak amplitudes, written as V<sub>pp</sub>. Set both scope channels to DC coupling and match the probe attenuation settings.</li>
+        <li>Use a 1 kHz sine wave with zero DC offset. Set the generator load display to Hi Z if available. Use measured peak amplitudes, written as V<sub>p</sub>. Set both scope channels to DC coupling and match the probe attenuation settings.</li>
         <li>Connect generator return and every scope ground clip to common 0 V, never to the −12 V rail or an output. Switch off before rewiring. Do not bridge adjacent IC pins with probes or short the output to a supply or ground.</li>
        </ul>
       </section>
@@ -20301,7 +20301,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
          </mrow>
         </math>
        </div>
-       <!-- Equation source: A_{v}=\frac{V_{out, pp}}{V_{in, pp}}≈1 -->
+       <!-- Equation source: A_{v}=\frac{V_{out, p}}{V_{in, p}}≈1 -->
        <div class="equation-block">
         <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
          <mrow>
@@ -20321,7 +20321,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
               <mi>V</mi>
              </mrow>
              <mrow>
-              <mtext>out, pp</mtext>
+              <mtext>out, p</mtext>
              </mrow>
             </msub>
            </mrow>
@@ -20331,7 +20331,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
               <mi>V</mi>
              </mrow>
              <mrow>
-              <mtext>in, pp</mtext>
+              <mtext>in, p</mtext>
              </mrow>
             </msub>
            </mrow>
@@ -20345,44 +20345,44 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
         <li>Use the datasheet pin numbers to build Figure 9.1. Connect the output directly to the inverting input. Connect R<sub>L</sub> of 10 kΩ.</li>
         <li>Connect scope CH1 to V<sub>in</sub> and CH2 to V<sub>out</sub>. Trigger on CH1. Apply the sine wave and adjust its measured input amplitude to the first target below.</li>
         <li>Record both amplitudes and calculate measured gain. Compare the traces and record whether their peaks occur together. Repeat for all targets.</li>
-        <li>At an input of 1 V<sub>pp</sub>, switch off and remove R<sub>L</sub>. Switch on and compare the unloaded output with the loaded reading. Reconnect R<sub>L</sub> with power off.</li>
+        <li>At an input of 1 V<sub>p</sub>, switch off and remove R<sub>L</sub>. Switch on and compare the unloaded output with the loaded reading. Reconnect R<sub>L</sub> with power off.</li>
        </ol>
        <div class="table-wrap">
         <table class="worksheet-table">
          <caption>Voltage follower readings</caption>
          <thead>
           <tr>
-           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
            <th scope="col"><strong>A</strong><strong><sub>v</sub></strong><strong> measured</strong></th>
            <th scope="col"><strong>Phase difference</strong><strong><br>degrees</strong></th>
           </tr>
          </thead>
          <tbody>
           <tr>
-           <th scope="row">0.5</th>
+           <th scope="row">1</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">1.0</th>
+           <th scope="row">2</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">1.5</th>
+           <th scope="row">3</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">2.0</th>
+           <th scope="row">4</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20391,7 +20391,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
          </tbody>
         </table>
        </div>
-       <p>At 1 V<sub>pp</sub> input   Loaded output ______ V<sub>pp</sub>   Unloaded output ______ V<sub>pp</sub></p>
+       <p>At 1 V<sub>p</sub> input   Loaded output ______ V<sub>p</sub>   Unloaded output ______ V<sub>p</sub></p>
       </article>
       <!-- ===== LAB 09 TASK 2 ===== -->
       <article class="task card" id="lab-09--task-2">
@@ -20445,7 +20445,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
          </mrow>
         </math>
        </div>
-       <!-- Equation source: V_{out, pp}=A_{v}V_{in, pp} -->
+       <!-- Equation source: V_{out, p}=A_{v}V_{in, p} -->
        <div class="equation-block">
         <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
          <mrow>
@@ -20454,7 +20454,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
             <mi>V</mi>
            </mrow>
            <mrow>
-            <mtext>out, pp</mtext>
+            <mtext>out, p</mtext>
            </mrow>
           </msub>
           <mo>=</mo>
@@ -20471,7 +20471,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
             <mi>V</mi>
            </mrow>
            <mrow>
-            <mtext>in, pp</mtext>
+            <mtext>in, p</mtext>
            </mrow>
           </msub>
          </mrow>
@@ -20480,25 +20480,25 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
        <ol class="task-steps">
         <li>Switch off and build Figure 9.2. Use 10 kΩ for R<sub>g</sub> and 20 kΩ for R<sub>f</sub>. Make R<sub>f</sub> using two 10 kΩ resistors in series. Keep R<sub>L</sub> of 10 kΩ connected.</li>
         <li>Connect CH1 to V<sub>in</sub> and CH2 to V<sub>out</sub>. Apply the 1 kHz sine wave with zero offset. Set each target input amplitude using the scope reading.</li>
-        <li>Calculate the expected output from the measured input. Record the measured output, gain and phase difference. Keep the input at or below 2 V<sub>pp</sub>.</li>
-        <li>At an input of 1 V<sub>pp</sub>, move CH2 to the inverting input. Compare its amplitude with CH1, then return CH2 to the output.</li>
+        <li>Calculate the expected output from the measured input. Record the measured output, gain and phase difference. Keep the input at or below 2 V<sub>p</sub>.</li>
+        <li>At an input of 1 V<sub>p</sub>, move CH2 to the inverting input. Compare its amplitude with CH1, then return CH2 to the output.</li>
        </ol>
        <div class="table-wrap">
         <table class="worksheet-table">
          <caption>Noninverting amplifier readings</caption>
          <thead>
           <tr>
-           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> calculated</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>in</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> calculated</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
            <th scope="col"><strong>A</strong><strong><sub>v</sub></strong><strong> measured</strong></th>
            <th scope="col"><strong>Phase difference</strong><strong><br>degrees</strong></th>
           </tr>
          </thead>
          <tbody>
           <tr>
-           <th scope="row">0.5</th>
+           <th scope="row">1</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20506,7 +20506,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">1.0</th>
+           <th scope="row">2</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20514,7 +20514,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">1.5</th>
+           <th scope="row">3</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20522,7 +20522,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
            <td class="write-cell"></td>
           </tr>
           <tr>
-           <th scope="row">2.0</th>
+           <th scope="row">4</th>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20588,29 +20588,29 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
          </mrow>
         </math>
        </div>
-       <p>For the in phase sine waves used here, add the two measured input V<sub>pp</sub> values to predict output V<sub>pp</sub>. The output reverses polarity; V<sub>pp</sub> itself is positive.</p>
+       <p>For the in phase sine waves used here, add the two measured input V<sub>p</sub> values to predict output V<sub>p</sub>. The output reverses polarity; V<sub>p</sub> itself is positive.</p>
        <ol class="task-steps">
         <li>Switch off and build Figure 9.3. Use 10 kΩ for R<sub>1</sub>, R<sub>2</sub>, R<sub>f</sub> and R<sub>L</sub>. Ground the noninverting input. Connect the generator signal directly to V<sub>1</sub> and across P<sub>1</sub>; connect the P<sub>1</sub> wiper to V<sub>2</sub>.</li>
         <li>Apply the 1 kHz sine wave with zero offset. Use CH1 at V<sub>1</sub> and CH2 at V<sub>2</sub>. Set the target amplitudes below using the generator and P<sub>1</sub>. Confirm that the input peaks occur together.</li>
-        <li>Record both measured inputs and calculate output V<sub>pp</sub>. Move CH2 to V<sub>out</sub> and measure its amplitude and phase relative to V<sub>1</sub>. Positive V<sub>1</sub> peaks should align with negative output peaks. Repeat for each pair.</li>
+        <li>Record both measured inputs and calculate output V<sub>p</sub>. Move CH2 to V<sub>out</sub> and measure its amplitude and phase relative to V<sub>1</sub>. Positive V<sub>1</sub> peaks should align with negative output peaks. Repeat for each pair.</li>
        </ol>
        <div class="table-wrap">
         <table class="worksheet-table">
          <caption>Inverting summer readings</caption>
          <thead>
           <tr>
-           <th scope="col"><strong>V</strong><strong><sub>1</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>2</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>1</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>2</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> calculated</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
-           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>pp</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>1</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>2</sub></strong><strong> target</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>1</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>2</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> calculated</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
+           <th scope="col"><strong>V</strong><strong><sub>out</sub></strong><strong> measured</strong><strong><br>V</strong><strong><sub>p</sub></strong></th>
           </tr>
          </thead>
          <tbody>
           <tr>
            <th scope="row">1.0</th>
-           <td>0.5</td>
+           <td>1.0</td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20618,15 +20618,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
           </tr>
           <tr>
            <th scope="row">1.0</th>
-           <td>1.0</td>
-           <td class="write-cell"></td>
-           <td class="write-cell"></td>
-           <td class="write-cell"></td>
-           <td class="write-cell"></td>
-          </tr>
-          <tr>
-           <th scope="row">2.0</th>
-           <td>1.0</td>
+           <td>2.0</td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
@@ -20635,6 +20627,14 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
           <tr>
            <th scope="row">2.0</th>
            <td>2.0</td>
+           <td class="write-cell"></td>
+           <td class="write-cell"></td>
+           <td class="write-cell"></td>
+           <td class="write-cell"></td>
+          </tr>
+          <tr>
+           <th scope="row">4.0</th>
+           <td>3.0</td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
            <td class="write-cell"></td>
