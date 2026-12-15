@@ -20716,12 +20716,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
         </a>
        </figure>
        <p>10 kΩ resistors × 4; 2.2 kΩ resistors × 2; 10 kΩ potentiometers × 2; two photoresistors and light shields for Task 5; one 100 µF, 50 V capacitor for the Task 4 reference. Use 0.25 W resistors.</p>
-       <h3>Before powering on</h3>
-       <ul>
-        <li>Find L165 pins and orientation in the datasheet. Use a suitable breakout and heatsinks. Switch off before rewiring; keep motor current paths short.</li>
-        <li>Task 1: up to 12 V, current limit 0.5 A. Tasks 2 to 4: one 24 V supply, current limit 0.75 A. Do not stall the motor.</li>
-        <li>Scope ground clips go to GND only. Avoid shorting IC pins with probes; never ground either motor terminal in Task 4.</li>
-       </ul>
+       
       </section>
       <!-- ===== LAB 10 TASK 1 ===== -->
       <article class="task card" id="lab-10--task-1">
@@ -20777,7 +20772,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
       <!-- ===== LAB 10 TASK 2 ===== -->
       <article class="task card" id="lab-10--task-2">
        <h2>Task 2 Demonstrate loading</h2>
-       <p>Build the 10 kΩ and 10 kΩ potential divider across the 24 V supply. Its unloaded output is 12 V, but it can supply very little motor current.</p>
+       <p>Build the potential divider shown below. Its unloaded output is 12 V, but it can supply very little motor current.</p>
        <figure class="circuit-figure">
         <a href="assets/lab-10/divider-loading.png" target="_blank" rel="noopener">
         <img src="assets/lab-10/divider-loading.png" alt="Figure 10.2 Compare the divider with and without the motor" width="1012" height="834" loading="lazy">
@@ -20825,7 +20820,7 @@ Go ahead and remove the pot from the circuit, so we can just measure the resista
       <!-- ===== LAB 10 TASK 3 ===== -->
       <article class="task card" id="lab-10--task-3">
        <h2>Task 3 Add the L165 power buffer</h2>
-       <p>Use the L165 as a voltage follower: connect V<sub>div</sub> to its non-inverting input and wire its output directly to the inverting input. </p>
+       <p>Use the L165 as a voltage follower. Connect V<sub>div</sub> of potential divider (previous task) to its non-inverting input and wire its output directly to the inverting input. </p>
        <figure class="circuit-figure">
         <a href="assets/lab-10/l165-follower.png" target="_blank" rel="noopener">
         <img src="assets/lab-10/l165-follower.png" alt="Figure 10.3 Direct voltage follower with no input or feedback resistors" width="1353" height="669" loading="lazy">
